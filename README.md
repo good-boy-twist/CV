@@ -2,7 +2,7 @@
 
 My academic and research CV, including my background, research experience, projects, and skills in **pharmacy, computational biology, computational chemistry, and AI-driven drug discovery**.
 
-## 📄 CV
+## Curriculum Vitae (CV)
 
 **[View my CV →](https://good-boy-twist.github.io/CV/)**
 
@@ -10,7 +10,7 @@ The CV is hosted through **GitHub Pages** and is updated periodically.
 
 ---
 
-## 🔬 Research Interests
+## Research Interests
 
 * Computational Drug Discovery
 * AI-driven Molecular Design
@@ -22,7 +22,7 @@ The CV is hosted through **GitHub Pages** and is updated periodically.
 
 ---
 
-## 🛠️ Technical Skills
+## Technical Skills
 
 **Programming & Data Science**
 
@@ -43,11 +43,7 @@ The CV is hosted through **GitHub Pages** and is updated periodically.
 
 ---
 
-## 🔗 Links
+## Links
 
 * **[Curriculum Vitae](https://good-boy-twist.github.io/CV/)**
 * **[GitHub](https://github.com/good-boy-twist)**
-
----
-
-> This repository serves as a landing page for my academic and research CV.
